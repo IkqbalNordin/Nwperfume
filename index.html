@@ -1,0 +1,1452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NW Perfume | Eau De Parfum — Premium Fragrance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-dark: #041810;
+      --bg-emerald: #07291b;
+      --bg-card: #0a3524;
+      --gold: #d4af37;
+      --gold-light: #f3d97c;
+      --gold-dim: rgba(212, 175, 55, 0.35);
+      --text-light: #f7f4eb;
+      --text-muted: #b8c4bc;
+      --font-serif: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'Montserrat', sans-serif;
+      --transition: all 0.3s ease;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--bg-dark);
+      color: var(--text-light);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* Gold Gradient Text Utility */
+    .gold-text {
+      background: linear-gradient(135deg, #f7e49e 0%, #d4af37 50%, #aa8018 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.85rem 1.8rem;
+      border-radius: 50px;
+      font-family: var(--font-sans);
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      text-decoration: none;
+      cursor: pointer;
+      transition: var(--transition);
+      border: 1px solid transparent;
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #f3d97c 0%, #d4af37 50%, #b5891e 100%);
+      color: #041810;
+      box-shadow: 0 4px 20px rgba(212, 175, 55, 0.25);
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 25px rgba(212, 175, 55, 0.45);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--gold-light);
+      border-color: var(--gold);
+    }
+
+    .btn-outline:hover {
+      background: rgba(212, 175, 55, 0.12);
+      transform: translateY(-2px);
+    }
+
+    /* Navigation */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      background: rgba(4, 24, 16, 0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 76px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      text-decoration: none;
+    }
+
+    .brand-monogram {
+      font-family: var(--font-serif);
+      font-size: 2rem;
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: -2px;
+    }
+
+    .brand-name {
+      font-family: var(--font-sans);
+      font-size: 0.78rem;
+      letter-spacing: 3px;
+      color: var(--text-light);
+      font-weight: 500;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .nav-links a {
+      color: var(--text-light);
+      text-decoration: none;
+      font-size: 0.82rem;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      transition: var(--transition);
+    }
+
+    .nav-links a:hover {
+      color: var(--gold-light);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .cart-btn {
+      position: relative;
+      background: rgba(212, 175, 55, 0.1);
+      border: 1px solid var(--gold-dim);
+      color: var(--gold-light);
+      padding: 0.55rem 1rem;
+      border-radius: 50px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.82rem;
+      font-weight: 600;
+      transition: var(--transition);
+    }
+
+    .cart-btn:hover {
+      background: rgba(212, 175, 55, 0.22);
+    }
+
+    .cart-count {
+      background: var(--gold);
+      color: #041810;
+      font-size: 0.72rem;
+      font-weight: 700;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Hero Section */
+    .hero {
+      min-height: 100vh;
+      padding-top: 100px;
+      padding-bottom: 60px;
+      display: flex;
+      align-items: center;
+      background:
+        radial-gradient(circle at 75% 30%, rgba(212, 175, 55, 0.14) 0%, transparent 45%),
+        radial-gradient(circle at 15% 80%, rgba(18, 92, 62, 0.55) 0%, transparent 50%),
+        linear-gradient(180deg, #041810 0%, #07291b 100%);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .hero-eyebrow {
+      font-size: 0.8rem;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      margin-bottom: 1rem;
+      display: inline-block;
+    }
+
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.8rem, 5.5vw, 4.6rem);
+      line-height: 1.08;
+      font-weight: 600;
+      margin-bottom: 1.2rem;
+    }
+
+    .hero p {
+      color: var(--text-muted);
+      font-size: 1rem;
+      max-width: 520px;
+      margin-bottom: 2rem;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .hero-visual {
+      position: relative;
+      display: flex;
+      justify-content: center;
+    }
+
+    .hero-image-frame {
+      position: relative;
+      width: 100%;
+      max-width: 420px;
+      border-radius: 20px;
+      padding: 8px;
+      background: linear-gradient(145deg, rgba(243, 217, 124, 0.7), rgba(212, 175, 55, 0.15));
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.55);
+    }
+
+    .hero-image-frame img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 14px;
+      object-fit: cover;
+    }
+
+    /* Features Strip */
+    .features-strip {
+      background: rgba(7, 41, 27, 0.9);
+      border-top: 1px solid var(--gold-dim);
+      border-bottom: 1px solid var(--gold-dim);
+      padding: 2.2rem 0;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.5rem;
+    }
+
+    .feature-item {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: 1rem 1.2rem;
+      border: 1px solid rgba(212, 175, 55, 0.25);
+      border-radius: 14px;
+      background: rgba(4, 24, 16, 0.45);
+    }
+
+    .feature-icon {
+      width: 46px;
+      height: 46px;
+      min-width: 46px;
+      border-radius: 50%;
+      border: 1px solid var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold-light);
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+
+    .feature-text h4 {
+      font-family: var(--font-serif);
+      font-size: 1.2rem;
+      color: var(--gold-light);
+      line-height: 1.2;
+    }
+
+    .feature-text span {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    /* Section Headings */
+    section {
+      padding: 5rem 0;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 650px;
+      margin: 0 auto 3rem;
+    }
+
+    .section-header .subtitle {
+      font-size: 0.78rem;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 0.5rem;
+      display: block;
+    }
+
+    .section-header h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.2rem, 4vw, 3.2rem);
+      font-weight: 600;
+      margin-bottom: 0.75rem;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    /* Filter Tabs */
+    .filter-tabs {
+      display: flex;
+      justify-content: center;
+      gap: 0.8rem;
+      margin-bottom: 2.5rem;
+      flex-wrap: wrap;
+    }
+
+    .filter-btn {
+      padding: 0.65rem 1.5rem;
+      border-radius: 50px;
+      background: transparent;
+      color: var(--text-muted);
+      border: 1px solid var(--gold-dim);
+      cursor: pointer;
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      transition: var(--transition);
+    }
+
+    .filter-btn.active,
+    .filter-btn:hover {
+      background: linear-gradient(135deg, #f3d97c, #d4af37);
+      color: #041810;
+      border-color: var(--gold);
+    }
+
+    /* Product Grid */
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+
+    .product-card {
+      background: linear-gradient(160deg, #0b3c28 0%, #051e14 100%);
+      border: 1px solid var(--gold-dim);
+      border-radius: 18px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: var(--transition);
+      position: relative;
+    }
+
+    .product-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--gold-light);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+    }
+
+    .product-badge {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      background: rgba(4, 24, 16, 0.85);
+      border: 1px solid var(--gold);
+      color: var(--gold-light);
+      font-size: 0.68rem;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      padding: 0.3rem 0.75rem;
+      border-radius: 50px;
+      z-index: 2;
+    }
+
+    .product-art {
+      height: 220px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at center, rgba(212, 175, 55, 0.18), transparent 70%);
+      border-bottom: 1px solid rgba(212, 175, 55, 0.18);
+      padding: 1.5rem;
+      position: relative;
+    }
+
+    /* CSS Bottle Illustration */
+    .bottle {
+      width: 84px;
+      height: 118px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, #1b5c3e, #051c12);
+      border: 2px solid var(--gold);
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.6);
+    }
+
+    .bottle::before {
+      content: "";
+      position: absolute;
+      top: -22px;
+      width: 24px;
+      height: 20px;
+      background: linear-gradient(90deg, #aa8018, #f7e49e, #b5891e);
+      border-radius: 2px 2px 0 0;
+    }
+
+    .bottle::after {
+      content: "";
+      position: absolute;
+      top: -38px;
+      width: 44px;
+      height: 18px;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.65), rgba(212, 175, 55, 0.35));
+      border: 1px solid rgba(255, 255, 255, 0.5);
+      border-radius: 4px;
+    }
+
+    .bottle-label {
+      width: 68px;
+      height: 82px;
+      border: 1px solid rgba(243, 217, 124, 0.65);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background: rgba(4, 24, 16, 0.72);
+      padding: 4px;
+    }
+
+    .bottle-label strong {
+      font-family: var(--font-serif);
+      color: var(--gold-light);
+      font-size: 1.15rem;
+      line-height: 1;
+    }
+
+    .bottle-label span {
+      font-size: 0.48rem;
+      letter-spacing: 1px;
+      color: #fff;
+      margin-top: 3px;
+    }
+
+    .bottle-label small {
+      font-size: 0.45rem;
+      color: var(--gold);
+      margin-top: 6px;
+    }
+
+    .product-body {
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .product-title-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 0.4rem;
+    }
+
+    .product-body h3 {
+      font-family: var(--font-serif);
+      font-size: 1.9rem;
+      font-style: italic;
+      color: var(--gold-light);
+    }
+
+    .product-size {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      letter-spacing: 1px;
+    }
+
+    .product-desc {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      margin-bottom: 1rem;
+      flex: 1;
+    }
+
+    .product-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-bottom: 1.2rem;
+    }
+
+    .tag {
+      font-size: 0.7rem;
+      padding: 0.2rem 0.6rem;
+      border-radius: 50px;
+      background: rgba(212, 175, 55, 0.12);
+      color: var(--gold-light);
+      border: 1px solid rgba(212, 175, 55, 0.25);
+    }
+
+    .product-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 1rem;
+      border-top: 1px solid rgba(212, 175, 55, 0.18);
+    }
+
+    .price {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--text-light);
+    }
+
+    .card-actions {
+      display: flex;
+      gap: 0.5rem;
+    }
+
+    .btn-sm {
+      padding: 0.55rem 1rem;
+      font-size: 0.72rem;
+    }
+
+    /* Campaigns / Posters Showcase */
+    .campaigns {
+      background: linear-gradient(180deg, #07291b 0%, #041810 100%);
+    }
+
+    .campaign-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2rem;
+    }
+
+    .campaign-card {
+      position: relative;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid var(--gold-dim);
+      background: #041810;
+    }
+
+    .campaign-card img {
+      width: 100%;
+      height: 460px;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.5s ease;
+    }
+
+    .campaign-card:hover img {
+      transform: scale(1.03);
+    }
+
+    .campaign-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(4, 24, 16, 0.92) 0%, transparent 55%);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 2rem;
+    }
+
+    .campaign-overlay h3 {
+      font-family: var(--font-serif);
+      font-size: 2rem;
+      color: var(--gold-light);
+      margin-bottom: 0.4rem;
+    }
+
+    .campaign-overlay p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 1rem;
+    }
+
+    /* Scent Finder Quiz */
+    .quiz-box {
+      max-width: 760px;
+      margin: 0 auto;
+      background: linear-gradient(145deg, #0b3c28, #051e14);
+      border: 1px solid var(--gold);
+      border-radius: 20px;
+      padding: 2.5rem;
+      text-align: center;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+
+    .quiz-step {
+      display: none;
+    }
+
+    .quiz-step.active {
+      display: block;
+    }
+
+    .quiz-question {
+      font-family: var(--font-serif);
+      font-size: 1.8rem;
+      color: var(--gold-light);
+      margin-bottom: 1.5rem;
+    }
+
+    .quiz-options {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 1rem;
+    }
+
+    .quiz-opt {
+      padding: 1.2rem 1rem;
+      border-radius: 12px;
+      background: rgba(4, 24, 16, 0.6);
+      border: 1px solid var(--gold-dim);
+      color: var(--text-light);
+      cursor: pointer;
+      font-family: var(--font-sans);
+      font-size: 0.9rem;
+      transition: var(--transition);
+    }
+
+    .quiz-opt:hover {
+      border-color: var(--gold-light);
+      background: rgba(212, 175, 55, 0.16);
+      transform: translateY(-2px);
+    }
+
+    .quiz-result h3 {
+      font-family: var(--font-serif);
+      font-size: 2.6rem;
+      font-style: italic;
+      margin: 0.5rem 0;
+    }
+
+    /* Cart Drawer */
+    .cart-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.65);
+      z-index: 1500;
+      opacity: 0;
+      pointer-events: none;
+      transition: var(--transition);
+    }
+
+    .cart-overlay.open {
+      opacity: 1;
+      pointer-events: all;
+    }
+
+    .cart-drawer {
+      position: fixed;
+      top: 0;
+      right: -420px;
+      width: 100%;
+      max-width: 400px;
+      height: 100vh;
+      background: #062116;
+      border-left: 1px solid var(--gold-dim);
+      z-index: 1600;
+      display: flex;
+      flex-direction: column;
+      transition: right 0.35s ease;
+    }
+
+    .cart-drawer.open {
+      right: 0;
+    }
+
+    .cart-header {
+      padding: 1.5rem;
+      border-bottom: 1px solid var(--gold-dim);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .cart-header h3 {
+      font-family: var(--font-serif);
+      font-size: 1.6rem;
+      color: var(--gold-light);
+    }
+
+    .close-btn {
+      background: none;
+      border: none;
+      color: var(--text-light);
+      font-size: 1.6rem;
+      cursor: pointer;
+    }
+
+    .cart-items {
+      flex: 1;
+      overflow-y: auto;
+      padding: 1.2rem;
+    }
+
+    .cart-empty {
+      text-align: center;
+      color: var(--text-muted);
+      padding: 3rem 1rem;
+    }
+
+    .cart-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.9rem;
+      margin-bottom: 0.8rem;
+      background: rgba(4, 24, 16, 0.55);
+      border: 1px solid rgba(212, 175, 55, 0.2);
+      border-radius: 12px;
+      gap: 0.8rem;
+    }
+
+    .cart-item-info h4 {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      color: var(--gold-light);
+    }
+
+    .cart-item-info span {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .qty-controls {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .qty-btn {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      border: 1px solid var(--gold-dim);
+      background: transparent;
+      color: var(--gold-light);
+      cursor: pointer;
+      font-weight: 700;
+    }
+
+    .cart-footer {
+      padding: 1.5rem;
+      border-top: 1px solid var(--gold-dim);
+      background: rgba(4, 24, 16, 0.7);
+    }
+
+    .cart-total {
+      display: flex;
+      justify-content: space-between;
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+
+    /* Quick View Modal */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.75);
+      z-index: 2000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+
+    .modal-overlay.open {
+      display: flex;
+    }
+
+    .modal-content {
+      background: linear-gradient(155deg, #0b3c28, #041810);
+      border: 1px solid var(--gold);
+      border-radius: 20px;
+      max-width: 560px;
+      width: 100%;
+      padding: 2rem;
+      position: relative;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 1rem;
+      right: 1.2rem;
+      background: none;
+      border: none;
+      color: var(--gold-light);
+      font-size: 1.8rem;
+      cursor: pointer;
+    }
+
+    .modal-content h3 {
+      font-family: var(--font-serif);
+      font-size: 2.3rem;
+      font-style: italic;
+      color: var(--gold-light);
+    }
+
+    .modal-meta {
+      font-size: 0.78rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1rem;
+      display: block;
+    }
+
+    .modal-notes {
+      margin: 1.2rem 0;
+      padding: 1rem;
+      border-radius: 12px;
+      background: rgba(4, 24, 16, 0.55);
+      border: 1px solid rgba(212, 175, 55, 0.25);
+      font-size: 0.88rem;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--gold-dim);
+      padding: 3rem 0 2rem;
+      text-align: center;
+      background: #03120c;
+    }
+
+    footer p {
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      margin-top: 0.8rem;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(100px);
+      background: linear-gradient(135deg, #f3d97c, #d4af37);
+      color: #041810;
+      padding: 0.75rem 1.5rem;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 0.85rem;
+      z-index: 3000;
+      opacity: 0;
+      transition: var(--transition);
+    }
+
+    .toast.show {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero-grid,
+      .campaign-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .hero p {
+        margin: 0 auto 2rem;
+      }
+
+      .hero-buttons {
+        justify-content: center;
+      }
+
+      .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .nav-links {
+        display: none;
+      }
+    }
+
+    @media (max-width: 550px) {
+      .features-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <nav>
+        <a href="#home" class="brand">
+          <span class="brand-monogram gold-text">NW</span>
+          <span class="brand-name">Perfume</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="#collection">Collection</a></li>
+          <li><a href="#campaigns">For Her & Him</a></li>
+          <li><a href="#quiz">Scent Finder</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button class="cart-btn" id="openCartBtn" aria-label="Open Cart">
+            <span>Cart</span>
+            <span class="cart-count" id="cartCount">0</span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-eyebrow">Eau De Parfum • 30ml Collection</span>
+        <h1>Luxury Scents Crafted for <span class="gold-text">Lasting Presence</span></h1>
+        <p>
+          Discover NW Perfume — an irresistible, long-lasting Eau De Parfum formulated to stay with you for up to 48 hours. Suitable for indoor and outdoor wear, and 100% <strong>Mesra Solat</strong>.
+        </p>
+        <div class="hero-buttons">
+          <a href="#collection" class="btn btn-gold">Shop Collection</a>
+          <a href="#quiz" class="btn btn-outline">Find Your Scent</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image-frame">
+          <img src="poster-all.jpg" alt="NW Perfume 30ml Premium Fragrance Collection" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Strip -->
+  <div class="features-strip">
+    <div class="container features-grid">
+      <div class="feature-item">
+        <div class="feature-icon">EDP</div>
+        <div class="feature-text">
+          <h4>Perfume EDP</h4>
+          <span>Premium Fragrance</span>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">48h</div>
+        <div class="feature-text">
+          <h4>Tahan 48 Jam</h4>
+          <span>Long-lasting wear</span>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">I/O</div>
+        <div class="feature-text">
+          <h4>Indoor & Outdoor</h4>
+          <span>Versatile all-day scent</span>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">MS</div>
+        <div class="feature-text">
+          <h4>Mesra Solat</h4>
+          <span>Prayer-friendly formula</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Product Collection -->
+  <section id="collection">
+    <div class="container">
+      <div class="section-header">
+        <span class="subtitle">Signature Lineup</span>
+        <h2>Our <span class="gold-text">Fragrance Collection</span></h2>
+        <p>Explore our five signature 30ml Eau De Parfum scents crafted for both women and men.</p>
+      </div>
+
+      <div class="filter-tabs">
+        <button class="filter-btn active" data-filter="all">All Scents (5)</button>
+        <button class="filter-btn" data-filter="women">Wanita / Women (3)</button>
+        <button class="filter-btn" data-filter="men">Lelaki / Men (2)</button>
+      </div>
+
+      <div class="products-grid" id="productsGrid">
+        <!-- Populated by JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Campaigns / Posters -->
+  <section class="campaigns" id="campaigns">
+    <div class="container">
+      <div class="section-header">
+        <span class="subtitle">Curated Editions</span>
+        <h2>Pilihan Wangian <span class="gold-text">Untuk Anda</span></h2>
+      </div>
+      <div class="campaign-grid">
+        <div class="campaign-card">
+          <img src="poster-women.jpg" alt="Pilihan Wangian Untuk Wanita" />
+          <div class="campaign-overlay">
+            <h3>Pilihan Untuk Wanita</h3>
+            <p>Obsession, Serene & Rose Noir — sweet, calming, and luxurious floral scents.</p>
+            <div>
+              <button class="btn btn-gold btn-sm" onclick="filterFromCampaign('women')">Explore Women</button>
+            </div>
+          </div>
+        </div>
+        <div class="campaign-card">
+          <img src="poster-men.jpg" alt="Pilihan Wangian Untuk Lelaki" />
+          <div class="campaign-overlay">
+            <h3>Pilihan Untuk Lelaki</h3>
+            <p>Elixir & Emperor — fresh, energetic, warm, and charismatic masculine scents.</p>
+            <div>
+              <button class="btn btn-gold btn-sm" onclick="filterFromCampaign('men')">Explore Men</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scent Finder Quiz -->
+  <section id="quiz">
+    <div class="container">
+      <div class="section-header">
+        <span class="subtitle">Interactive Guide</span>
+        <h2>Not Sure Which <span class="gold-text">To Choose?</span></h2>
+        <p>Answer two quick questions and we'll match you with your ideal NW Perfume.</p>
+      </div>
+
+      <div class="quiz-box">
+        <div class="quiz-step active" id="quizStep1">
+          <div class="quiz-question">1. Who are you shopping for?</div>
+          <div class="quiz-options">
+            <button class="quiz-opt" onclick="selectQuizGender('women')">Wanita (Women)</button>
+            <button class="quiz-opt" onclick="selectQuizGender('men')">Lelaki (Men)</button>
+          </div>
+        </div>
+
+        <div class="quiz-step" id="quizStep2">
+          <div class="quiz-question">2. What vibe do you prefer?</div>
+          <div class="quiz-options" id="quizVibeOptions">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <div class="quiz-step quiz-result" id="quizResult">
+          <span class="subtitle">Your Perfect Match</span>
+          <h3 class="gold-text" id="resultName"></h3>
+          <p id="resultDesc" style="color: var(--text-muted); margin-bottom: 1.5rem;"></p>
+          <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+            <button class="btn btn-gold" id="resultAddBtn">Add to Cart</button>
+            <button class="btn btn-outline" onclick="resetQuiz()">Try Again</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="brand" style="justify-content: center;">
+        <span class="brand-monogram gold-text">NW</span>
+        <span class="brand-name">Perfume</span>
+      </div>
+      <p>Eau De Parfum • Premium Fragrance • Long Lasting • Mesra Solat</p>
+      <p>&copy; <span id="year"></span> NW Perfume. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Shopping Cart Drawer -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button class="close-btn" id="closeCartBtn" aria-label="Close Cart">&times;</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty">Your cart is empty.</div>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total</span>
+        <span class="gold-text" id="cartTotal">RM 0.00</span>
+      </div>
+      <button class="btn btn-gold" style="width: 100%;" id="checkoutBtn">Order via WhatsApp</button>
+    </div>
+  </aside>
+
+  <!-- Quick View Modal -->
+  <div class="modal-overlay" id="quickViewModal">
+    <div class="modal-content">
+      <button class="modal-close" id="closeModalBtn" aria-label="Close Modal">&times;</button>
+      <span class="modal-meta" id="modalMeta"></span>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc" style="color: var(--text-muted); margin-top: 0.6rem;"></p>
+      <div class="modal-notes" id="modalNotes"></div>
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 1.5rem;">
+        <span class="price" id="modalPrice"></span>
+        <button class="btn btn-gold" id="modalAddBtn">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast">Added to cart!</div>
+
+  <script>
+    // ====== CONFIG ======
+    // Replace with your real WhatsApp number (include country code 60, no + or spaces)
+    const WHATSAPP_NUMBER = "60105335340";
+
+    const products = [
+      {
+        id: "obsession",
+        name: "Obsession",
+        category: "women",
+        categoryLabel: "Wanita",
+        size: "30ml EDP",
+        price: 59.00,
+        description: "Manis, feminin dan memikat. Sesuai untuk penampilan yang lebih sensual & elegan.",
+        tags: ["Manis", "Feminin", "Sensual"],
+        bestFor: "Date nights, evening events & special occasions."
+      },
+      {
+        id: "serene",
+        name: "Serene",
+        category: "women",
+        categoryLabel: "Wanita",
+        size: "30ml EDP",
+        price: 59.00,
+        description: "Lembut, bersih dan menenangkan. Sesuai untuk harian, fresh dan feminin.",
+        tags: ["Lembut", "Bersih", "Menenangkan"],
+        bestFor: "Daily wear, office & casual daytime outings."
+      },
+      {
+        id: "rose-noir",
+        name: "Rose Noir",
+        category: "women",
+        categoryLabel: "Wanita",
+        size: "30ml EDP",
+        price: 59.00,
+        description: "Floral mewah, misteri dan elegan. Sesuai untuk anda yang sukakan bau berkelas & berkarisma.",
+        tags: ["Floral Mewah", "Misteri", "Berkarisma"],
+        bestFor: "Formal gatherings & making a bold, classy impression."
+      },
+      {
+        id: "elixir",
+        name: "Elixir",
+        category: "men",
+        categoryLabel: "Lelaki",
+        size: "30ml EDP",
+        price: 59.00,
+        description: "Segar, bertenaga dan maskulin. Sesuai untuk gaya hidup aktif, harian dan santai.",
+        tags: ["Segar", "Bertenaga", "Maskulin"],
+        bestFor: "Active lifestyle, outdoor wear & everyday freshness."
+      },
+      {
+        id: "emperor",
+        name: "Emperor",
+        category: "men",
+        categoryLabel: "Lelaki",
+        size: "30ml EDP",
+        price: 59.00,
+        description: "Maskulin, hangat dan berkarisma. Sesuai untuk penampilan lebih matang, yakin dan elegan.",
+        tags: ["Hangat", "Berkarisma", "Elegan"],
+        bestFor: "Business meetings, evening wear & confident presence."
+      }
+    ];
+
+    let cart = JSON.parse(localStorage.getItem("nw_perfume_cart")) || [];
+    let currentFilter = "all";
+
+    // ====== RENDER PRODUCTS ======
+    const productsGrid = document.getElementById("productsGrid");
+
+    function renderProducts(filter = "all") {
+      currentFilter = filter;
+      const list = filter === "all" ? products : products.filter(p => p.category === filter);
+
+      productsGrid.innerHTML = list.map(p => `
+        <article class="product-card">
+          <span class="product-badge">${p.categoryLabel}</span>
+          <div class="product-art">
+            <div class="bottle">
+              <div class="bottle-label">
+                <strong>NW</strong>
+                <span>NW PERFUME</span>
+                <small>${p.name}</small>
+              </div>
+            </div>
+          </div>
+          <div class="product-body">
+            <div class="product-title-row">
+              <h3>${p.name}</h3>
+              <span class="product-size">${p.size}</span>
+            </div>
+            <p class="product-desc">${p.description}</p>
+            <div class="product-tags">
+              ${p.tags.map(t => `<span class="tag">${t}</span>`).join("")}
+            </div>
+            <div class="product-footer">
+              <span class="price">RM ${p.price.toFixed(2)}</span>
+              <div class="card-actions">
+                <button class="btn btn-outline btn-sm" onclick="openQuickView('${p.id}')">Details</button>
+                <button class="btn btn-gold btn-sm" onclick="addToCart('${p.id}')">+ Add</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    // Filter tabs
+    document.querySelectorAll(".filter-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderProducts(btn.dataset.filter);
+      });
+    });
+
+    function filterFromCampaign(cat) {
+      document.querySelectorAll(".filter-btn").forEach(b => {
+        b.classList.toggle("active", b.dataset.filter === cat);
+      });
+      renderProducts(cat);
+      document.getElementById("collection").scrollIntoView({ behavior: "smooth" });
+    }
+
+    // ====== CART LOGIC ======
+    const cartDrawer = document.getElementById("cartDrawer");
+    const cartOverlay = document.getElementById("cartOverlay");
+    const cartItemsEl = document.getElementById("cartItems");
+    const cartCountEl = document.getElementById("cartCount");
+    const cartTotalEl = document.getElementById("cartTotal");
+
+    function saveCart() {
+      localStorage.setItem("nw_perfume_cart", JSON.stringify(cart));
+    }
+
+    function addToCart(id) {
+      const product = products.find(p => p.id === id);
+      const existing = cart.find(item => item.id === id);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({ id: product.id, name: product.name, price: product.price, size: product.size, qty: 1 });
+      }
+      saveCart();
+      updateCartUI();
+      showToast(`${product.name} added to cart`);
+    }
+
+    function updateQty(id, delta) {
+      const item = cart.find(i => i.id === id);
+      if (!item) return;
+      item.qty += delta;
+      if (item.qty <= 0) {
+        cart = cart.filter(i => i.id !== id);
+      }
+      saveCart();
+      updateCartUI();
+    }
+
+    function updateCartUI() {
+      const totalItems = cart.reduce((sum, i) => sum + i.qty, 0);
+      const totalPrice = cart.reduce((sum, i) => sum + i.price * i.qty, 0);
+      cartCountEl.textContent = totalItems;
+      cartTotalEl.textContent = `RM ${totalPrice.toFixed(2)}`;
+
+      if (cart.length === 0) {
+        cartItemsEl.innerHTML = `<div class="cart-empty">Your cart is empty.</div>`;
+        return;
+      }
+
+      cartItemsEl.innerHTML = cart.map(item => `
+        <div class="cart-item">
+          <div class="cart-item-info">
+            <h4>${item.name}</h4>
+            <span>${item.size} • RM ${item.price.toFixed(2)}</span>
+          </div>
+          <div class="qty-controls">
+            <button class="qty-btn" onclick="updateQty('${item.id}', -1)">-</button>
+            <span>${item.qty}</span>
+            <button class="qty-btn" onclick="updateQty('${item.id}', 1)">+</button>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function toggleCart(open) {
+      cartDrawer.classList.toggle("open", open);
+      cartOverlay.classList.toggle("open", open);
+    }
+
+    document.getElementById("openCartBtn").addEventListener("click", () => toggleCart(true));
+    document.getElementById("closeCartBtn").addEventListener("click", () => toggleCart(false));
+    cartOverlay.addEventListener("click", () => toggleCart(false));
+
+    // WhatsApp Checkout
+    document.getElementById("checkoutBtn").addEventListener("click", () => {
+      if (cart.length === 0) {
+        showToast("Your cart is empty!");
+        return;
+      }
+      let message = "Hi NW Perfume! I would like to order:\n\n";
+      cart.forEach(item => {
+        message += `• ${item.name} (${item.size}) x${item.qty} — RM ${(item.price * item.qty).toFixed(2)}\n`;
+      });
+      const total = cart.reduce((sum, i) => sum + i.price * i.qty, 0);
+      message += `\nTotal: RM ${total.toFixed(2)}`;
+      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+      window.open(url, "_blank");
+    });
+
+    // ====== QUICK VIEW MODAL ======
+    const modal = document.getElementById("quickViewModal");
+    let modalProductId = null;
+
+    function openQuickView(id) {
+      const p = products.find(item => item.id === id);
+      modalProductId = id;
+      document.getElementById("modalMeta").textContent = `${p.categoryLabel} • ${p.size} • Mesra Solat`;
+      document.getElementById("modalTitle").textContent = p.name;
+      document.getElementById("modalDesc").textContent = p.description;
+      document.getElementById("modalNotes").innerHTML = `
+        <strong>Character:</strong> ${p.tags.join(", ")}<br/>
+        <strong>Best for:</strong> ${p.bestFor}<br/>
+        <strong>Longevity:</strong> Tahan sehingga 48 jam
+      `;
+      document.getElementById("modalPrice").textContent = `RM ${p.price.toFixed(2)}`;
+      modal.classList.add("open");
+    }
+
+    document.getElementById("closeModalBtn").addEventListener("click", () => modal.classList.remove("open"));
+    modal.addEventListener("click", e => {
+      if (e.target === modal) modal.classList.remove("open");
+    });
+    document.getElementById("modalAddBtn").addEventListener("click", () => {
+      if (modalProductId) addToCart(modalProductId);
+      modal.classList.remove("open");
+    });
+
+    // ====== SCENT FINDER QUIZ ======
+    function selectQuizGender(gender) {
+      const vibeContainer = document.getElementById("quizVibeOptions");
+      if (gender === "women") {
+        vibeContainer.innerHTML = `
+          <button class="quiz-opt" onclick="showQuizResult('obsession')">Sweet, Feminine & Sensual</button>
+          <button class="quiz-opt" onclick="showQuizResult('serene')">Soft, Clean & Calming</button>
+          <button class="quiz-opt" onclick="showQuizResult('rose-noir')">Luxurious, Mysterious & Floral</button>
+        `;
+      } else {
+        vibeContainer.innerHTML = `
+          <button class="quiz-opt" onclick="showQuizResult('elixir')">Fresh, Energetic & Active</button>
+          <button class="quiz-opt" onclick="showQuizResult('emperor')">Warm, Mature & Charismatic</button>
+        `;
+      }
+      document.getElementById("quizStep1").classList.remove("active");
+      document.getElementById("quizStep2").classList.add("active");
+    }
+
+    function showQuizResult(id) {
+      const p = products.find(item => item.id === id);
+      document.getElementById("resultName").textContent = p.name;
+      document.getElementById("resultDesc").textContent = p.description;
+      document.getElementById("resultAddBtn").onclick = () => addToCart(p.id);
+
+      document.getElementById("quizStep2").classList.remove("active");
+      document.getElementById("quizResult").classList.add("active");
+    }
+
+    function resetQuiz() {
+      document.getElementById("quizStep2").classList.remove("active");
+      document.getElementById("quizResult").classList.remove("active");
+      document.getElementById("quizStep1").classList.add("active");
+    }
+
+    // ====== TOAST ======
+    function showToast(msg) {
+      const toast = document.getElementById("toast");
+      toast.textContent = msg;
+      toast.classList.add("show");
+      setTimeout(() => toast.classList.remove("show"), 2200);
+    }
+
+    // Init
+    document.getElementById("year").textContent = new Date().getFullYear();
+    renderProducts();
+    updateCartUI();
+  </script>
+</body>
+</html>
