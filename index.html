@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>NW Perfume | Eau De Parfum — Premium Fragrance</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -708,10 +708,12 @@
     .cart-drawer {
       position: fixed;
       top: 0;
+      bottom: 0; /* Ganti height: 100vh supaya ikut saiz skrin sebenar */
       right: -420px;
       width: 100%;
       max-width: 400px;
-      height: 100vh;
+      height: 100dvh;
+      max-height: -webkit-fill-available;
       background: #062116;
       border-left: 1px solid var(--gold-dim);
       z-index: 1600;
@@ -748,7 +750,9 @@
 
     .cart-items {
       flex: 1;
+      min-height: 0; /* Wajib supaya senarai produk boleh scroll */
       overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
       padding: 1.2rem;
     }
 
@@ -799,9 +803,10 @@
     }
 
     .cart-footer {
-      padding: 1.5rem;
+      flex-shrink: 0;
+      padding: 1.2rem 1.5rem calc(1.5rem + env(safe-area-inset-bottom));
       border-top: 1px solid var(--gold-dim);
-      background: rgba(4, 24, 16, 0.7);
+      background: rgba(4, 24, 16, 0.95);
     }
 
     .cart-total {
@@ -974,7 +979,7 @@
         <span class="hero-eyebrow">Eau De Parfum • 30ml Collection</span>
         <h1>Luxury Scents Crafted for <span class="gold-text">Lasting Presence</span></h1>
         <p>
-          Discover NW Perfume — an irresistible, long-lasting Eau De Parfum formulated to stay with you for up to 48 hours. Suitable for indoor and outdoor wear, and 100% <strong>Mesra Solat</strong>.
+          <strong>Discover NW Perfume!</strong> Enjoy a long-lasting fragrance that keeps you smelling fresh and confident for up to 48 hours. Perfect for everyday wear, both indoors and outdoors. <strong>100% Prayer-Friendly (Mesra Solat).</strong>
         </p>
         <div class="hero-buttons">
           <a href="#collection" class="btn btn-gold">Shop Collection</a>
